@@ -1,26 +1,18 @@
 # Quartier Sainte-Anne
 
-Prototype de jeu de survie en monde ouvert, dans un quartier fictif inspiré des rues de Port-au-Prince et de Cap-Haïtien. Ce n’est pas la carte d’un vrai pâté de maisons.
+Jeu de tir en troisième personne, dans le navigateur.
 
-Le jeu se joue dans le navigateur (Vite + Three.js).
+https://haitianboy-509.github.io/quartier-sainte-anne/
 
-## Jouer
+Vite et Three.js. Collisions, caméra à l'épaule, animations Mixamo, armes (visée, recul, munitions), ennemis qui marchent et tirent, voitures conduisibles. Le quartier est fictif, inspiré de Port-au-Prince et de Cap-Haïtien. Les voitures sont des modèles Kenney (CC0).
 
-Version en ligne : https://haitianboy-509.github.io/quartier-sainte-anne/
-
-En local :
+Le dossier `unreal/` est un début de module C++ pour Unreal Engine 5. Ce qui se joue, c'est la version navigateur.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Puis ouvrir http://127.0.0.1:5173
+http://127.0.0.1:5173
 
-- ZQSD ou WASD pour marcher, Shift pour courir
-- Souris pour regarder
-- C ou clic droit pour viser, V ou clic gauche pour tirer
-- E pour ramasser une arme, des munitions, ouvrir une porte ou conduire
-- Échap pour le menu
-
-Les voitures sont des modèles libres (Kenney, CC0), pas des modèles officiels.
+ZQSD ou WASD, Shift pour courir. Souris pour regarder. C ou clic droit pour viser, V ou clic gauche pour tirer. E pour ramasser, ouvrir ou conduire. Échap pour le menu.
